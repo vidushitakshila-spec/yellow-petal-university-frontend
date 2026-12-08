@@ -1,0 +1,1 @@
+import type { department } from "../features/departments/types/department";
