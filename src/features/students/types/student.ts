@@ -1,4 +1,4 @@
-import type { Course } from "../../courses/types/course";
+//import type { Course } from "../../courses/types/course";
 import type { StudentStatus } from "./studentStatus";
 
 export interface Student {
@@ -7,6 +7,6 @@ export interface Student {
     dob: string;
     email: string;
     deptId: number; //department :Department; we are not embedding the department object here, just the id
-    courses: Course[];
+    courseIds: number[];
     status: StudentStatus;
 };
