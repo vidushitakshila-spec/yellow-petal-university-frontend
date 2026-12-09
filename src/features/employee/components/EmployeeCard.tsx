@@ -1,6 +1,7 @@
 
 import type { Employee } from "../types/employee";
 import { getDepartmentName } from "../utils/employeeUtils";
+import {get}
 
 interface EmployeeCardProps {
     employee: Employee;

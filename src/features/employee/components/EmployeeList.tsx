@@ -1,6 +1,7 @@
 import type { Employee } from "../types/employee";
 import EmployeeCard from "./EmployeeCard";
 
+
 interface EmployeeListProps {
     employees: Employee[];
 }
