@@ -1,15 +1,77 @@
-// src/data/students.ts
-
 import type { Student } from "../features/students/types/student";
+
 
 export const students: Student[] = [
     {
-        id: 101,
+        studentId: 101,
         studName: "Aarav Sharma",
         dob: "2002-05-12",
         email: "aarav@example.com",
-        departmentId: 1,
+        deptId: 1001,
         courseIds: [101, 102],
-        status: "ACTIVE"
+        status: "ACTIVE",
+    },
+    {
+        studentId: 102,
+        studName: "Priya Nair",
+        dob: "2003-08-24",
+        email: "priya.nair@example.com",
+        deptId: 1001,
+        courseIds: [102, 103, 104],
+        status: "ACTIVE",
+    },
+    {
+        studentId: 103,
+        studName: "Rohan Verma",
+        dob: "2001-11-03",
+        email: "rohan.verma@example.com",
+        deptId: 1002,
+        courseIds: [105, 106],
+        status: "ACTIVE",
+    },
+    {
+        studentId: 104,
+        studName: "Ananya Iyer",
+        dob: "2002-02-19",
+        email: "ananya.iyer@example.com",
+        deptId: 1003,
+        courseIds: [107, 108],
+        status: "ACTIVE",
+    },
+    {
+        studentId: 105,
+        studName: "Kabir Malhotra",
+        dob: "2001-07-15",
+        email: "kabir.m@example.com",
+        deptId: 1004,
+        courseIds: [109],
+        status: "INACTIVE",
+    },
+    {
+        studentId: 106,
+        studName: "Meera Joshi",
+        dob: "2003-01-29",
+        email: "meera.joshi@example.com",
+        deptId: 1001,
+        courseIds: [101, 104],
+        status: "ACTIVE",
+    },
+    {
+        studentId: 107,
+        studName: "Vikramaditya Rao",
+        dob: "2000-12-10",
+        email: "vikram.rao@example.com",
+        deptId: 1002,
+        courseIds: [105],
+        status: "GRADUATED",
+    },
+    {
+        studentId: 108,
+        studName: "Neha Kulkarni",
+        dob: "2002-09-07",
+        email: "neha.k@example.com",
+        deptId: 1005,
+        courseIds: [101, 109],
+        status: "ACTIVE",
     },
 ];

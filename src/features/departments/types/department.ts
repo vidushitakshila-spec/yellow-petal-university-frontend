@@ -1,5 +1,5 @@
 export interface Department {
-    departmentId: number;
+    deptId: number;
     deptName: string;
     deptCode: string;
     description: string;
